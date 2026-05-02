@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Delivery App</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #ff5722;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .food-item {
+            background: white;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 10px;
+            display: inline-block;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0px 2px 5px gray;
+        }
+
+        .food-item img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: #ff5722;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e64a19;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍕 My Food Delivery</h1>
+    <p>Order your favorite food online</p>
+</header>
+
+<div class="container">
+
+    <div class="food-item">
+        <img src="https://via.placeholder.com/200" alt="Pizza">
+        <h3>Pizza</h3>
+        <p>₹199</p>
+        <button onclick="order('Pizza')">Order Now</button>
+    </div>
+
+    <div class="food-item">
+        <img src="https://via.placeholder.com/200" alt="Burger">
+        <h3>Burger</h3>
+        <p>₹99</p>
+        <button onclick="order('Burger')">Order Now</button>
+    </div>
+
+    <div class="food-item">
+        <img src="https://via.placeholder.com/200" alt="Biryani">
+        <h3>Biryani</h3>
+        <p>₹149</p>
+        <button onclick="order('Biryani')">Order Now</button>
+    </div>
+
+    <div class="food-item">
+        <img src="https://via.placeholder.com/200" alt="Pasta">
+        <h3>Pasta</h3>
+        <p>₹129</p>
+        <button onclick="order('Pasta')">Order Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Food Delivery App</p>
+</footer>
+
+<script>
+    function order(item) {
+        alert("You ordered: " + item);
+    }
+</script>
+
+</body>
+</html>
